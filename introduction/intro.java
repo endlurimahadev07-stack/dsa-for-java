@@ -19,7 +19,7 @@ public class intro {
     */
 // grading System
 
-public class intro {
+/*public class intro {
     public static void main(String[] args) {
         int score = 85;
 
@@ -38,6 +38,19 @@ public class intro {
             System.out.println("Invalid score. Enter a value between 0 and 100.");
         }
     }
-}
+}*/
 
+// gcd 
+public class intro{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n1 = sc.nextInt();
+        int n2 = sc.nextInt();
+
+        while(n1%n2!=0){
+            int rem = n1%n2;
+            System.out.println(rem);
+        }
+    }
+}
 
